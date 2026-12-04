@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" fill="none">
+<defs>
+ <radialGradient id="a"><stop stop-color="#e674c7" stop-opacity=".36"/><stop offset="1" stop-color="#a34cbe" stop-opacity="0"/></radialGradient>
+ <radialGradient id="p" cx="29%" cy="22%" r="84%"><stop stop-color="#ffdddf"/><stop offset=".33" stop-color="#e7a0c7"/><stop offset=".66" stop-color="#9d5d9b"/><stop offset="1" stop-color="#3b214c"/></radialGradient>
+ <radialGradient id="c" cx="30%" cy="25%" r="80%"><stop stop-color="#ffdbe7"/><stop offset=".55" stop-color="#f095be"/><stop offset="1" stop-color="#9b4d8e"/></radialGradient>
+ <radialGradient id="suit" cx="25%" cy="20%"><stop stop-color="#eee1ff"/><stop offset="1" stop-color="#9974b7"/></radialGradient>
+ <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#75466d"/><stop offset="1" stop-color="#24152e"/></linearGradient>
+ <linearGradient id="rocket" x1="0" x2="1"><stop stop-color="#fff1df"/><stop offset=".5" stop-color="#e6adc6"/><stop offset="1" stop-color="#975985"/></linearGradient>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="3" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".13"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+ <clipPath id="sphere"><circle cx="397" cy="363" r="209"/></clipPath>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<ellipse cx="397" cy="335" rx="355" ry="300" fill="url(#a)"/>
+<g opacity=".65" stroke="#dca7d8"><ellipse cx="397" cy="358" rx="315" ry="73" transform="rotate(-18 397 358)" stroke-dasharray="2 10"/><ellipse cx="397" cy="358" rx="306" ry="110" transform="rotate(24 397 358)" stroke-opacity=".22"/></g>
+<circle cx="397" cy="363" r="209" fill="url(#p)"/>
+<g clip-path="url(#sphere)">
+ <path d="M166 287q70-20 118 16t125-6q65-26 125 14t117-1v-140H166Z" fill="#f3c1d0" opacity=".5"/>
+ <path d="M178 441q70-55 135-14t124 4q71-35 187 17v121H178Z" fill="#7d4387" opacity=".28"/>
+ <path d="M183 345q75-29 132 21t128-7q77-36 176 6M210 477q64-27 126 1t130-6q65-30 122-5" stroke="#fff1e7" stroke-opacity=".13" stroke-width="16" stroke-linecap="round"/>
+ <g fill="#6e4075" opacity=".43"><ellipse cx="288" cy="375" rx="42" ry="23" transform="rotate(-20 288 375)"/><ellipse cx="486" cy="455" rx="32" ry="18" transform="rotate(19 486 455)"/><ellipse cx="442" cy="298" rx="27" ry="15"/><ellipse cx="348" cy="507" rx="20" ry="12"/><ellipse cx="567" cy="365" rx="19" ry="12"/></g>
+ <g stroke="#ffd5e5" stroke-width="5" opacity=".34"><ellipse cx="285" cy="372" rx="45" ry="26" transform="rotate(-20 285 372)"/><ellipse cx="485" cy="452" rx="35" ry="20" transform="rotate(19 485 452)"/><ellipse cx="442" cy="295" rx="29" ry="16"/></g>
+ <rect x="170" y="145" width="455" height="440" filter="url(#grain)" opacity=".6"/>
+</g>
+<path d="M198 293a209 209 0 0 1 286-124" stroke="#ffe3ef" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+<!-- Miniature moon garden -->
+<g stroke-linecap="round"><path d="M258 222q-16-45 3-69m2 63q16-29 38-37M533 235q12-49-8-77m9 65q21-25 43-30" stroke="#e8b1dd" stroke-width="6"/><g fill="#f8c7de"><ellipse cx="261" cy="151" rx="11" ry="15"/><ellipse cx="302" cy="178" rx="12" ry="9"/><ellipse cx="525" cy="157" rx="10" ry="14"/><ellipse cx="578" cy="193" rx="13" ry="8"/></g><g fill="#ffe0a8"><circle cx="264" cy="148" r="5"/><circle cx="302" cy="178" r="4"/><circle cx="525" cy="156" r="4"/></g></g>
+<!-- Pip, original clay astronaut -->
+<ellipse cx="394" cy="213" rx="70" ry="14" fill="#4b284f" opacity=".45" filter="url(#shadow)"/>
+<g transform="translate(394 141)">
+ <path d="M-34 24Q-61 24-67 49Q-67 63-54 61L-31 49M33 22Q58 24 65 3Q76-1 80 10Q78 38 48 45" fill="url(#suit)" stroke="#a27ca8" stroke-width="2"/>
+ <rect x="-40" y="15" width="80" height="74" rx="34" fill="url(#suit)"/>
+ <rect x="-22" y="38" width="44" height="29" rx="9" fill="#8d629f" stroke="#e7d1ec" stroke-width="2"/>
+ <path d="M0 50c-9-11-18 2 0 13 18-11 9-24 0-13" fill="#ffb1d6"/>
+ <rect x="-39" y="77" width="34" height="22" rx="11" fill="url(#c)"/><rect x="6" y="77" width="34" height="22" rx="11" fill="url(#c)"/>
+ <circle cy="-18" r="63" fill="url(#c)" stroke="#e7a1c3" stroke-width="2"/>
+ <ellipse cy="-17" rx="48" ry="45" fill="url(#glass)" stroke="#ffdeed" stroke-width="3"/>
+ <ellipse cx="-15" cy="-34" rx="22" ry="9" transform="rotate(-20 -15 -34)" fill="#fff0f6" opacity=".2"/>
+ <ellipse cx="-16" cy="-15" rx="6" ry="9" fill="#f9dbe8"/><ellipse cx="16" cy="-15" rx="6" ry="9" fill="#f9dbe8"/><path d="M-6-1q6 7 12 0" stroke="#f6c7de" stroke-width="3" stroke-linecap="round"/>
+ <circle cx="-26" cy="-2" r="5" fill="#e78ab8" opacity=".6"/><circle cx="26" cy="-2" r="5" fill="#e78ab8" opacity=".6"/>
+ <path d="M4-79V-97" stroke="#f5abc8" stroke-width="6" stroke-linecap="round"/><path d="M4-114l5 12 13 1-10 9 3 13-11-7-11 7 3-13-10-9 13-1z" fill="#ffe3aa" stroke="#f3b9a9" stroke-width="2"/>
+</g>
+<!-- Little comet spacecraft -->
+<g transform="translate(655 190) rotate(28)">
+ <path d="M-15 55q-22 28 15 63 37-35 15-63" fill="#ffa7c6" opacity=".25"/><path d="M-8 54q-11 19 8 39 19-20 8-39" fill="#ffd9b6"/>
+ <path d="M-29 22q-31 20-36 51l35-15M29 22q31 20 36 51L30 58" fill="#ac6da5" stroke="#d28fbc" stroke-width="2"/>
+ <path d="M0-60Q51-17 34 43q-34 22-68 0Q-51-17 0-60Z" fill="url(#rocket)" stroke="#f5c7dc" stroke-width="2"/>
+ <path d="M0-60Q20-43 29-22q-29-10-58 0Q-20-43 0-60Z" fill="url(#c)"/>
+ <circle cy="1" r="22" fill="#785079" stroke="#ffd7e2" stroke-width="4"/><path d="M0-1c-14-16-26 5 0 20 26-15 14-36 0-20" fill="#ffb7d5" transform="scale(.63)"/>
+ <rect x="-22" y="43" width="44" height="15" rx="7" fill="#a675ac"/>
+</g>
+<g fill="#ffe4c5"><path d="M125 189l4 13 13 4-13 4-4 13-4-13-13-4 13-4z"/><path d="M695 400l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path d="M173 503l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/><circle cx="608" cy="110" r="3"/><circle cx="94" cy="331" r="3"/><circle cx="718" cy="310" r="2"/><circle cx="584" cy="535" r="3"/></g>
+</svg>

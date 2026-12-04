@@ -1,0 +1,1 @@
+module.exports = { content: ['./index.html', './src/**/*.{ts,tsx}'], theme: { extend: { colors: { void: '#09060f', plum: '#1a0d27', rose: '#ff3c96', stardust: '#d3bedc', lavender: '#ae8bfa', blush: '#ffbbd9', ivory: '#fff0f7' }, fontFamily: { display: ['Georgia', 'Times New Roman', 'serif'], mono: ['ui-monospace', 'SFMono-Regular', 'Consolas', 'monospace'] } } }, plugins: [] };
